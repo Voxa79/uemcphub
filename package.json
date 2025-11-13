@@ -1,0 +1,47 @@
+{
+  "name": "ue-mcp-servers",
+  "version": "1.0.0",
+  "description": "EU-compliant Model Context Protocol Servers for sovereign digital public services",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:all": "npm run build --workspaces",
+    "test": "jest",
+    "test:all": "node test-all-servers.js",
+    "lint": "eslint . --ext .ts",
+    "start:eidas": "node packages/mcp-eidas-auth/dist/server.js",
+    "start:compliance": "node packages/mcp-eu-compliance-check/dist/server.js",
+    "start:sovereignty": "node packages/mcp-eu-data-sovereignty/dist/server.js",
+    "start:galileo": "node packages/mcp-galileo-integration/dist/server.js",
+    "start:copernicus": "node packages/mcp-copernicus-integration/dist/server.js",
+    "start:eudat": "node packages/mcp-eudat-integration/dist/server.js",
+    "start:gdpr": "node packages/mcp-gdpr-compliance/dist/server.js",
+    "start:ai-act": "node packages/mcp-ai-act-documentation/dist/server.js",
+    "start:dsa-dma": "node packages/mcp-dsa-dma-reporting/dist/server.js",
+    "start:manufacturing": "node packages/mcp-manufacturing-data/dist/server.js",
+    "start:connected-vehicle": "node packages/mcp-connected-vehicle/dist/server.js",
+    "start:genomic": "node packages/mcp-genomic-data/dist/server.js",
+    "start:medical-imaging": "node packages/mcp-medical-imaging/dist/server.js",
+    "start:public-admin": "node packages/mcp-public-admin/dist/server.js",
+    "start:digital-skills": "node packages/mcp-digital-skills/dist/server.js",
+    "start:digital-mobility": "node packages/mcp-digital-mobility/dist/server.js",
+    "start:virtual-worlds": "node packages/mcp-virtual-worlds/dist/server.js",
+    "start:gateway": "node packages/mcp-gateway/dist/server.js",
+    "start:all": "concurrently \"npm run start:manufacturing\" \"npm run start:genomic\" \"npm run start:eidas\" \"npm run start:gdpr\" \"npm run start:compliance\" \"npm run start:sovereignty\" \"npm run start:galileo\" \"npm run start:copernicus\" \"npm run start:eudat\" \"npm run start:ai-act\" \"npm run start:dsa-dma\" \"npm run start:connected-vehicle\" \"npm run start:medical-imaging\" \"npm run start:public-admin\" \"npm run start:digital-skills\" \"npm run start:digital-mobility\" \"npm run start:virtual-worlds\" \"npm run start:gateway\""
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@typescript-eslint/eslint-plugin": "^5.0.0",
+    "@typescript-eslint/parser": "^5.0.0",
+    "concurrently": "^7.6.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "typescript": "^4.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1"
+  }
+}

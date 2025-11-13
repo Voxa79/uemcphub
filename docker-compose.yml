@@ -1,0 +1,169 @@
+version: '3.8'
+
+services:
+  # Gateway service that acts as the main entry point
+  mcp-gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mcp-eidas-auth
+      - mcp-eu-compliance-check
+      - mcp-eu-data-sovereignty
+      - mcp-galileo-integration
+      - mcp-copernicus-integration
+      - mcp-eudat-integration
+      - mcp-gdpr-compliance
+      - mcp-ai-act-documentation
+      - mcp-dsa-dma-reporting
+      - mcp-manufacturing-data
+      - mcp-connected-vehicle
+      - mcp-genomic-data
+      - mcp-medical-imaging
+      - mcp-public-admin
+      - mcp-digital-skills
+      - mcp-digital-mobility
+      - mcp-virtual-worlds
+    networks:
+      - mcp-network
+
+  # Individual MCP servers with exposed ports (8001-8017 range)
+  mcp-eidas-auth:
+    build: .
+    command: npm run start:eidas
+    ports:
+      - "8001:8001"
+    networks:
+      - mcp-network
+
+  mcp-eu-compliance-check:
+    build: .
+    command: npm run start:compliance
+    ports:
+      - "8002:8002"
+    networks:
+      - mcp-network
+
+  mcp-eu-data-sovereignty:
+    build: .
+    command: npm run start:sovereignty
+    ports:
+      - "8003:8003"
+    networks:
+      - mcp-network
+
+  mcp-galileo-integration:
+    build: .
+    command: npm run start:galileo
+    ports:
+      - "8004:8004"
+    networks:
+      - mcp-network
+
+  mcp-copernicus-integration:
+    build: .
+    command: npm run start:copernicus
+    ports:
+      - "8005:8005"
+    networks:
+      - mcp-network
+
+  mcp-eudat-integration:
+    build: .
+    command: npm run start:eudat
+    ports:
+      - "8006:8006"
+    networks:
+      - mcp-network
+
+  mcp-gdpr-compliance:
+    build: .
+    command: npm run start:gdpr
+    ports:
+      - "8007:8007"
+    networks:
+      - mcp-network
+
+  mcp-ai-act-documentation:
+    build: .
+    command: npm run start:ai-act
+    ports:
+      - "8008:8008"
+    networks:
+      - mcp-network
+
+  mcp-dsa-dma-reporting:
+    build: .
+    command: npm run start:dsa-dma
+    ports:
+      - "8009:8009"
+    networks:
+      - mcp-network
+
+  mcp-manufacturing-data:
+    build: .
+    command: npm run start:manufacturing
+    ports:
+      - "8010:8010"
+    networks:
+      - mcp-network
+
+  mcp-connected-vehicle:
+    build: .
+    command: npm run start:connected-vehicle
+    ports:
+      - "8011:8011"
+    networks:
+      - mcp-network
+
+  mcp-genomic-data:
+    build: .
+    command: npm run start:genomic
+    ports:
+      - "8012:8012"
+    networks:
+      - mcp-network
+
+  mcp-medical-imaging:
+    build: .
+    command: npm run start:medical-imaging
+    ports:
+      - "8013:8013"
+    networks:
+      - mcp-network
+
+  mcp-public-admin:
+    build: .
+    command: npm run start:public-admin
+    ports:
+      - "8014:8014"
+    networks:
+      - mcp-network
+
+  mcp-digital-skills:
+    build: .
+    command: npm run start:digital-skills
+    ports:
+      - "8015:8015"
+    networks:
+      - mcp-network
+
+  mcp-digital-mobility:
+    build: .
+    command: npm run start:digital-mobility
+    ports:
+      - "8016:8016"
+    networks:
+      - mcp-network
+
+  mcp-virtual-worlds:
+    build: .
+    command: npm run start:virtual-worlds
+    ports:
+      - "8017:8017"
+    networks:
+      - mcp-network
+
+networks:
+  mcp-network:
+    driver: bridge

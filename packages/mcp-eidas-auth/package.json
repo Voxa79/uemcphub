@@ -1,0 +1,19 @@
+{
+  "name": "@ue-mcp/mcp-eidas-auth",
+  "version": "1.0.0",
+  "description": "eIDAS Authentication Server for EU Model Context Protocol",
+  "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^4.0.0"
+  }
+}
