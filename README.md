@@ -1,32 +1,33 @@
-# EU MCP Servers
+# EUMCPHUB
 
 A collection of EU-compliant Model Context Protocol Servers for sovereign digital public services.
 
 ## Services Included
 
-1. **Manufacturing Data APIs Server** (Port 3001)
-2. **Genomic Data APIs Server** (Port 3002)
-3. **eIDAS Authentication Server** (Port 3009)
-4. **GDPR Compliance Server** (Port 3015)
-5. **EU Compliance Check Server** (Port 3010)
-6. **EU Data Sovereignty Server** (Port 3011)
-7. **Galileo Integration Server** (Port 3012)
-8. **Copernicus Integration Server** (Port 3013)
-9. **EUDAT Integration Server** (Port 3014)
-10. **AI Act Documentation Server** (Port 3016)
-11. **DSA DMA Reporting Server** (Port 3017)
-12. **Connected Vehicle Server** (Port 3018)
-13. **Medical Imaging Server** (Port 3019)
-14. **Public Administration Server** (Port 3020)
-15. **Digital Skills Server** (Port 3021)
-16. **Digital Mobility Server** (Port 3022)
-17. **Virtual Worlds Server** (Port 3023)
-18. **Gateway Server** (Port 3000)
+1. **Manufacturing Data APIs Server** (Port 8010)
+2. **Genomic Data APIs Server** (Port 8012)
+3. **eIDAS Authentication Server** (Port 8001)
+4. **GDPR Compliance Server** (Port 8007)
+5. **EU Compliance Check Server** (Port 8002)
+6. **EU Data Sovereignty Server** (Port 8003)
+7. **Galileo Integration Server** (Port 8004)
+8. **Copernicus Integration Server** (Port 8005)
+9. **EUDAT Integration Server** (Port 8006)
+10. **AI Act Documentation Server** (Port 8008)
+11. **DSA DMA Reporting Server** (Port 8009)
+12. **Connected Vehicle Server** (Port 8011)
+13. **Medical Imaging Server** (Port 8013)
+14. **Public Administration Server** (Port 8014)
+15. **Digital Skills Server** (Port 8015)
+16. **Digital Mobility Server** (Port 8016)
+17. **Virtual Worlds Server** (Port 8017)
+18. **Gateway Server** (Port 8000)
 
 ## Prerequisites
 
 - Node.js (v18 or higher)
 - npm (v8 or higher)
+- Docker (optional, for containerized deployment)
 
 ## Installation
 
@@ -99,17 +100,17 @@ Each server exposes the following RESTful API endpoints:
 ### List available tools:
 
 ```bash
-curl http://localhost:3001/tools
+curl http://localhost:8010/tools
 ```
 
 ### Call a specific tool:
 
 ```bash
-curl -X POST http://localhost:3001/tools/search_manufacturing_datasets \
+curl -X POST http://localhost:8010/tools/search_manufacturing_datasets \
   -H "Content-Type: application/json" \
   -d '{"query": "industrial production"}'
 ```
 
 ## Configuration
 
-The servers are configured to run on specific ports as defined in the docker-compose.yml file. Each server implements EU compliance standards including GDPR, eIDAS, and AI Act requirements.
+The servers are configured to run on specific ports in the 8000-8017 range to avoid conflicts with commonly used ports. Each server implements EU compliance standards including GDPR, eIDAS, and AI Act requirements.
