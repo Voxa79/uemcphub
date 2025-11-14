@@ -1,0 +1,182 @@
+[
+  {
+    "name": "EU Manufacturing Data APIs",
+    "key": "EUManufacturingData",
+    "command": "node",
+    "description": "European manufacturing data APIs with sovereign digital public services compliance",
+    "args": [
+      "packages/mcp-manufacturing-data/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "EU Genomic Data APIs",
+    "key": "EUGenomicData",
+    "command": "node",
+    "description": "European genomic data APIs with GDPR and sovereign digital public services compliance",
+    "args": [
+      "packages/mcp-genomic-data/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "eIDAS Authentication",
+    "key": "EIDASAuth",
+    "command": "node",
+    "description": "EU-compliant identity verification and authentication services using eIDAS standards",
+    "args": [
+      "packages/mcp-eidas-auth/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "GDPR Compliance",
+    "key": "GDPRCompliance",
+    "command": "node",
+    "description": "Data protection and privacy compliance tools for GDPR requirements",
+    "args": [
+      "packages/mcp-gdpr-compliance/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "EU Compliance Check",
+    "key": "EUComplianceCheck",
+    "command": "node",
+    "description": "Verification of compliance with EU regulations and standards",
+    "args": [
+      "packages/mcp-eu-compliance-check/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "EU Data Sovereignty",
+    "key": "EUDataSovereignty",
+    "command": "node",
+    "description": "Tools for maintaining data sovereignty within the EU",
+    "args": [
+      "packages/mcp-eu-data-sovereignty/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Galileo Integration",
+    "key": "GalileoIntegration",
+    "command": "node",
+    "description": "Access to EU Galileo satellite navigation data",
+    "args": [
+      "packages/mcp-galileo-integration/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Copernicus Integration",
+    "key": "CopernicusIntegration",
+    "command": "node",
+    "description": "Access to EU Copernicus Earth observation data",
+    "args": [
+      "packages/mcp-copernicus-integration/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "EUDAT Integration",
+    "key": "EUDATIntegration",
+    "command": "node",
+    "description": "Access to European research data through EUDAT services",
+    "args": [
+      "packages/mcp-eudat-integration/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "AI Act Documentation",
+    "key": "AIActDocumentation",
+    "command": "node",
+    "description": "Compliance tools for the EU Artificial Intelligence Act",
+    "args": [
+      "packages/mcp-ai-act-documentation/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "DSA DMA Reporting",
+    "key": "DSADMAReporting",
+    "command": "node",
+    "description": "Digital Services Act and Digital Markets Act compliance reporting",
+    "args": [
+      "packages/mcp-dsa-dma-reporting/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Connected Vehicle",
+    "key": "ConnectedVehicle",
+    "command": "node",
+    "description": "Intelligent transport systems and vehicle data services",
+    "args": [
+      "packages/mcp-connected-vehicle/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Medical Imaging",
+    "key": "MedicalImaging",
+    "command": "node",
+    "description": "Secure medical imaging data access and processing",
+    "args": [
+      "packages/mcp-medical-imaging/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Public Administration",
+    "key": "PublicAdministration",
+    "command": "node",
+    "description": "Digital public services and e-government tools",
+    "args": [
+      "packages/mcp-public-admin/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Digital Skills",
+    "key": "DigitalSkills",
+    "command": "node",
+    "description": "Training and certification for digital competencies",
+    "args": [
+      "packages/mcp-digital-skills/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Digital Mobility",
+    "key": "DigitalMobility",
+    "command": "node",
+    "description": "Smart mobility and transportation data services",
+    "args": [
+      "packages/mcp-digital-mobility/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "Virtual Worlds",
+    "key": "VirtualWorlds",
+    "command": "node",
+    "description": "Metaverse and virtual environment services",
+    "args": [
+      "packages/mcp-virtual-worlds/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  },
+  {
+    "name": "EU MCP Gateway",
+    "key": "EUMCPGateway",
+    "command": "node",
+    "description": "Central access point for all EU MCP services",
+    "args": [
+      "packages/mcp-gateway/dist/server.js"
+    ],
+    "homepage": "https://github.com/EUMCPHUB/ue-mcp-servers"
+  }
+]
